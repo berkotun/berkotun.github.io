@@ -22,7 +22,7 @@ Stack: Python, Pandas, NumPy, Scikit-learn, OpenCV.
 
 ## 🤖 Ask My AI Agent
 Want to know more about my technical decisions, code architecture, or problem-solving approach? 
-👉 **[Chat with my AI Copilot here](https://poe.com/preview/2lTgymftfznO06vs12e7)**
+👉 **[Chat with my AI Copilot here](https://poe.com/preview/6lv85Ez3VKtoKePEM9l2)** 
 
 ---
 
