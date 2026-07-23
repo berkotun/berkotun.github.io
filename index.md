@@ -21,7 +21,8 @@ Stack: Python, Pandas, NumPy, Scikit-learn, OpenCV.
 ---
 
 ## 🤖 Ask My AI Agent
-Want to know more about my technical decisions, code architecture, or problem-solving approach? 
+
+Have specific questions about my data preparation pipelines, target leakage testing, or threshold optimization decisions? Chat with my AI representative to dive deeper into my technical architecture and problem-solving approach.
 👉 **[Chat with my AI Copilot here](https://poe.com/berk-ai-bot)** 
 
 ---
